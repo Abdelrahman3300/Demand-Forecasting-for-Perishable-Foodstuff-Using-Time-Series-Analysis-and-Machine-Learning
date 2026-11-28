@@ -1,0 +1,2 @@
+# Demand-Forecasting-for-Perishable-Foodstuff-Using-Time-Series-Analysis-and-Machine-Learning
+A web-based decision support system that records daily product sales, sent and returned quantities, and applies time series analysis and machine learning (ARIMA, Naive Bayes, Random Forest, ANN) to forecast future demand for a foodstuff company. The goal is to help decision makers reduce losses from expired products 
